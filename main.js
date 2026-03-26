@@ -1,4 +1,4 @@
-import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.module.js";
+/* THREE is provided by three.min.js in index.html */
 
 const canvas = document.querySelector("#bg");
 
@@ -6,6 +6,7 @@ const canvas = document.querySelector("#bg");
 const scene = new THREE.Scene();
 
 /* Camera */
+// Everything that will be drawn gets added here.
 const camera = new THREE.PerspectiveCamera(
   75,
   window.innerWidth / window.innerHeight,

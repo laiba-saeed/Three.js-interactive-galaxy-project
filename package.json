@@ -1,9 +1,9 @@
 {
   "name": "three",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Three.js galaxy demo (logic in index.html). Runtime uses vendor/three.min.js (UMD); npm three is for reference/types.",
   "scripts": {
+    "start": "python3 -m http.server 5173",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
